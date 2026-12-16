@@ -44,5 +44,6 @@ dlc_westernstar_49x.scs
 dlc_westernstar_57x.scs
 dlc_westernstar_5700xe.scs
 dlc_rt_ford.scs
+dlc_rt_dodge.scs
 dlc_lodeking.scs
 }
